@@ -10,7 +10,7 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
       - uses: gradle/actions/setup-gradle@v4
-      - run: gradle wrapper --gradle-version 8.10
+      - run: gradle wrapper --gradle-version 8.12
       - run: chmod +x gradlew
       - run: ./gradlew build
       - uses: actions/upload-artifact@v4
